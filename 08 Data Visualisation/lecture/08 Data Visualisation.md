@@ -16,6 +16,8 @@ plt.show()
 
 ## More than a thousand words
 
+Letes have a look at some performance scores for three training methods across different amounts of practice. First, lets print the summary statistics. Which training method is best, which should we pursue?
+
 ```python
 import numpy as np
 
@@ -70,8 +72,6 @@ This notation is helpful for quick looks at data, because its very minimal. Howe
 
 In the example below, we explicitly create a figure with three axes. In this object-oriented notation, we can reference all elements to attach for example scatter and line plots, labels, titles etc. This gives us very specific control over these objects.
 
-Matplotlib is very capable, but also quite the mess for historic reasons. Note for example the inconsistency between the naming of `ax.set_title` and `fig.suptitle`… it is what it is!
-
 ```python
 fig, axes = plt.subplots(1, 3, sharey=True, figsize=(6, 4), layout='tight')
 
@@ -93,9 +93,11 @@ fig.show()
 
 ![Cell output](media/08%20matplotlib_b.png)
 
+Matplotlib is very capable, but also quite the mess for historic reasons. Note for example the inconsistency between the naming of `ax.set_title` and `fig.suptitle`… it is what it is!
+
 Nevertheless its quirks, I really encourage you to familiarise with Matplotlib's most important concepts. For explorative data analysis as well as for quick "on the fly" checks (e.g., that the data you're working on / transforming is what you expect it), plotting is indispensible.
 
-Once you internalised these concepts, You'll often be faster to just write visualisations in Python over requesting them through coding LLMs. Especially after a couple of iterations through a plot, gen-ai code will be \<unübersichtlich>ly verbose.
+Once you internalised these concepts, you’ll often find it quicker to create plots yourself in Python than to ask an LLM to generate it. Especially, after a few rounds of revisions, AI generated code can get long enough and it becomes hard to tweak it yourself.
 
 ### Plot Anatomy
 
